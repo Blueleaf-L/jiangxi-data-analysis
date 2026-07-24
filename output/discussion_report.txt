@@ -1,0 +1,16 @@
+江西省人口变化综合分析 — 讨论报告
+==================================================
+
+数据来源:
+  南昌市: 南昌市统计局, 2024年统计公报
+         https://tjj.nc.gov.cn/ncstjj/tjgb/202504/9c9970f1d6a8479993281c7fca862881.shtml
+  赣州市: 赣州市统计局, 2024年统计公报
+         https://www.ganzhou.gov.cn/zfxxgk/tjzdtjgb/202504/809e53ad53f4418ab8f63335fb613605.shtml
+  萍乡市: 萍乡市统计局, 2024年统计公报
+         https://tjgb.hongheiku.com/djs/60743.html
+  景德镇市: 景德镇市统计局, 2024年统计公报
+         https://tjj.jdz.gov.cn/zwzx/ztzl/tjgb/t1022490.shtml
+  上饶市: 上饶市统计局, 2024年统计公报
+         http://tjj.zgsr.gov.cn/tjj/ndtjgb/202504/03aa4b8eb649476faa6048652f5cc5b9.shtml
+
+详见控制台完整输出。
